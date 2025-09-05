@@ -1,0 +1,33 @@
+body,
+html {
+    margin: 0px;
+    padding: 0px;
+  height: 100%;
+}
+.container{
+height: 81%;
+width: 50%;
+position: relative;
+top: 7%;
+  animation: wave 10s infinite ease-in ;
+}
+@media screen and (max-width: 759px){
+    img{
+        width: 100%;
+    }
+}
+@keyframes wave{
+    0%{
+        transform: scale(0);
+    }
+     55%{
+        transform: scale(0.5);
+    }
+    100%{
+        transform: scale(1);
+    }
+    
+}
+.stop-animation{
+    animation-play-state: paused;
+}
